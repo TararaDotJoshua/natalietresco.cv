@@ -1,0 +1,5 @@
+# Original photos stay on this computer: they are full-size, carry camera and location data,
+# and include pictures that were deliberately left off the site.
+Photos/
+.DS_Store
+.claude/
